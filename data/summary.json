@@ -1,0 +1,108 @@
+{
+  "environment": {
+    "python": "3.9.13",
+    "numpy": "1.23.5",
+    "scipy": "1.9.1",
+    "matplotlib": "3.7.1"
+  },
+  "method": "Radau",
+  "rtol": 1e-09,
+  "atol": 1e-12,
+  "experiment1": {
+    "ode_error": 7.407074953391657e-12,
+    "residual": 2.3523183401152892e-11,
+    "mass_drift": 2.042810365310288e-14,
+    "relative_mass_drift": 4.085620730620576e-15,
+    "terminal_time": 24.0,
+    "grid_size": 21,
+    "ode_runs_grid": 1323,
+    "K_values": [
+      0.01,
+      1.0,
+      100.0
+    ],
+    "input_range": [
+      0.05,
+      5.0
+    ],
+    "same_totals_output": 0.585786437626905
+  },
+  "experiment2": {
+    "original": {
+      "ode_error": 8.002631543546634e-12,
+      "residual": 8.002917776983282e-12,
+      "mass_drift": 2.0463630789890885e-12,
+      "relative_mass_drift": 9.006684287271582e-15,
+      "terminal_time": 24.0
+    },
+    "chains": {
+      "ode_error": 1.1081553452640946e-09,
+      "residual": 2.7102196042960713e-09,
+      "mass_drift": 7.04972080711741e-10,
+      "relative_mass_drift": 7.108210225621507e-13,
+      "terminal_time": 504.0
+    },
+    "input_count": 121,
+    "input_range": [
+      0.001,
+      1000.0
+    ],
+    "epsilons": [
+      0.3,
+      0.1,
+      0.03,
+      0.01
+    ],
+    "solver_crosscheck": [
+      {
+        "M": 0.001,
+        "epsilon": 0.01,
+        "Radau_BDF_max_difference": 2.233456475320139e-16
+      },
+      {
+        "M": 1.0,
+        "epsilon": 0.01,
+        "Radau_BDF_max_difference": 1.3644640972643174e-13
+      },
+      {
+        "M": 1000.0,
+        "epsilon": 0.01,
+        "Radau_BDF_max_difference": 6.821210263296962e-13
+      }
+    ],
+    "errors_by_epsilon": {
+      "0.3": {
+        "max_absolute_error": 0.06587536919153081,
+        "max_relative_error": 0.08705794242036433,
+        "absolute_bound": 0.06666666666666667,
+        "relative_bound": 0.09999999999999999
+      },
+      "0.1": {
+        "max_absolute_error": 0.022099675039829236,
+        "max_relative_error": 0.03175044517496973,
+        "absolute_bound": 0.022222222222222223,
+        "relative_bound": 0.03333333333333333
+      },
+      "0.03": {
+        "max_absolute_error": 0.006644817230730737,
+        "max_relative_error": 0.009852405150553403,
+        "absolute_bound": 0.006666666666666666,
+        "relative_bound": 0.01
+      },
+      "0.01": {
+        "max_absolute_error": 0.0022163622812074735,
+        "max_relative_error": 0.0033167525017152645,
+        "absolute_bound": 0.0022222222222222222,
+        "relative_bound": 0.0033333333333333335
+      }
+    }
+  },
+  "exact_dimer_replication": {
+    "ode_error": 1.7838508448164703e-13,
+    "residual": 7.540079671741751e-13,
+    "mass_drift": 2.567668300201831e-13,
+    "relative_mass_drift": 2.567668300201831e-13,
+    "terminal_time": 24.0
+  },
+  "runtime_seconds": 189.2187791
+}

@@ -1,0 +1,6 @@
+# Exact versions used for the paper runs (Python 3.9.13):
+# numpy==1.23.5, scipy==1.9.1, matplotlib==3.7.1, sympy==1.10.1
+numpy>=1.23.5
+scipy>=1.9.1
+matplotlib>=3.7.1
+sympy>=1.10.1
